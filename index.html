@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>TOKO THOHIR PREMIUM - Akun & Reseller Terpercaya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Poppins', sans-serif;
+            background: #000000;
+            background-image: radial-gradient(circle at 15% 30%, #111111 2%, #000000 90%);
+            color: #f0f0f0;
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        /* kartu elegan hitam putih */
+        .card {
+            background: #0a0a0a;
+            border: 1px solid #2c2c2c;
+            border-radius: 2rem;
+            padding: 2rem 1.8rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255,255,255,0.05);
+            transition: transform 0.2s ease, border-color 0.2s;
+        }
+
+        .card:hover {
+            border-color: #555555;
+            transform: translateY(-3px);
+        }
+
+        /* elemen hitam putih - sentuhan kece */
+        h1, h2, h3 {
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 2.7rem;
+            background: linear-gradient(135deg, #FFFFFF, #aaaaaa);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            border-left: 4px solid #ffffff;
+            padding-left: 1rem;
+            margin: 0.5rem 0 1rem 0;
+        }
+
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .badge {
+            background: #1a1a1a;
+            border: 1px solid #3a3a3a;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #dddddd;
+            backdrop-filter: blur(2px);
+        }
+
+        .badge.white {
+            background: #ffffff;
+            color: #000000;
+            font-weight: 700;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: #bcbcbc;
+            margin-bottom: 1.5rem;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .stats span {
+            background: #111111;
+            border: 1px solid #2b2b2b;
+            padding: 0.3rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1.8rem 0 1rem;
+        }
+
+        .btn {
+            background: #1f1f1f;
+            padding: 0.7rem 1.8rem;
+            border-radius: 2rem;
+            text-decoration: none;
+            font-weight: 600;
+            color: #eeeeee;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: 1px solid #3f3f3f;
+        }
+
+        .btn-primary {
+            background: #ffffff;
+            color: #000000;
+            border: none;
+            box-shadow: 0 2px 8px rgba(255,255,255,0.1);
+        }
+
+        .btn-primary:hover {
+            background: #e0e0e0;
+            transform: scale(1.02);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #5a5a5a;
+        }
+
+        .btn-outline:hover {
+            background: #1c1c1c;
+            border-color: #aaaaaa;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .testi-card {
+            background: #0c0c0c;
+            border-radius: 1.5rem;
+            padding: 1.4rem 1.2rem;
+            border-left: 3px solid #ffffff;
+            transition: 0.2s;
+        }
+
+        .stars {
+            color: #f5b042;
+            letter-spacing: 2px;
+            margin-bottom: 0.7rem;
+            font-size: 1.1rem;
+        }
+
+        .testi-text {
+            font-style: italic;
+            margin-bottom: 0.6rem;
+            color: #cfcfcf;
+        }
+
+        /* qris khusus */
+        .qris-section {
+            background: #030303;
+            border-radius: 1.8rem;
+            padding: 1.8rem;
+            text-align: center;
+            border: 1px solid #2c2c2c;
+            margin: 1rem 0;
+        }
+
+        .qris-image {
+            max-width: 280px;
+            width: 100%;
+            border-radius: 24px;
+            background: white;
+            padding: 0.8rem;
+            margin: 0 auto;
+            display: block;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.8);
+        }
+
+        .nomor-owner {
+            background: #111;
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 40px;
+            font-family: monospace;
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin: 0.8rem 0;
+            border: 1px solid #525252;
+        }
+
+        .reseller-section {
+            background: #050505;
+            padding: 1.5rem;
+            border-radius: 1.8rem;
+            margin-top: 1rem;
+            text-align: center;
+            border: 1px solid #2a2a2a;
+        }
+
+        .price-badge {
+            background: #1a1a1a;
+            display: inline-block;
+            padding: 0.6rem 1.8rem;
+            border-radius: 60px;
+            font-weight: 800;
+            font-size: 1.9rem;
+            color: #ffffff;
+            margin: 0.8rem 0;
+            border: 1px solid #4b4b4b;
+        }
+
+        hr {
+            border-color: #2b2b2b;
+            margin: 1rem 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+            color: #aaa;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 1.3rem;
+            }
+            .nomor-owner {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- CARD 1 : TOKO THOHIR PREMIUM (pengganti KK21) -->
+    <div class="card">
+        <div class="premium-header" style="text-align: center;">
+            <div class="badge-group">
+                <div class="badge">⚡ Trusted - Fast - Guaranteed</div>
+                <div class="badge white">🔥 TOKO THOHIR PREMIUM</div>
+                <div class="badge">⭐ Akses Penuh</div>
+            </div>
+            <h1>TOKO THOHIR PREMIUM<br><span style="font-size: 1.6rem;">Harga Terjangkau • 24/7 Support</span></h1>
+            <div class="tagline">Akses streaming, AI, dan produktivitas premium tanpa mahal.<br>Bergabung dengan resmi — terpercaya, respon cepat!</div>
+            <div class="stats">
+                <span>✅ 19+ Platform</span>
+                <span>🔒 garansi 100%</span>
+                <span>⚡ 24/7 Nonstop</span>
+            </div>
+            <div class="btn-group">
+                <a href="#" class="btn btn-primary">💎 Lihat Katalog</a>
+                <a href="#" class="btn btn-outline">🤝 Jadi Reseller</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 2 : KONFIRMASI PEMBAYARAN + QRIS DANA (foto dari link) & NOMOR OWNER -->
+    <div class="card">
+        <div style="text-align: center;">
+            <span style="background: #ffffff10; padding: 0.2rem 1rem; border-radius: 30px; font-weight: bold;">💳 KONFIRMASI PEMBAYARAN KE OWNER</span>
+            <h2 style="margin: 1rem 0 0.25rem;">Nomor Resmi Admin</h2>
+            <div class="nomor-owner">
+                📞 085936682759
+            </div>
+            <p style="margin-bottom: 0.5rem;">Segera konfirmasi setelah melakukan pembayaran via WhatsApp / Telegram</p>
+            <div class="btn-group">
+                <a href="https://wa.me/6285936682759" target="_blank" class="btn btn-primary">💬 Konfirmasi ke WhatsApp</a>
+                <a href="https://t.me/+6285936682759" target="_blank" class="btn btn-outline">📱 Chat via Telegram</a>
+            </div>
+        </div>
+
+        <!-- QRIS DANA dari gambar yang diberikan -->
+        <div class="qris-section">
+            <h3 style="margin-bottom: 0.8rem;">📸 Scan QRIS DANA (Pembayaran Resmi)</h3>
+            <img class="qris-image" src="https://files.catbox.moe/8izjx2.jpg" alt="QRIS DANA Toko Thohir Premium">
+            <p style="margin-top: 1rem; font-size: 0.85rem;">Scan menggunakan aplikasi DANA atau bank pendukung QRIS.<br>Setelah bayar, kirim bukti ke nomor di atas.</p>
+            <div class="badge" style="background: #000; margin-top: 0.7rem;">📌 TOKO THOHIR PREMIUM • TERVERIFIKASI</div>
+        </div>
+    </div>
+
+    <!-- CARD 3 : TESTIMONI & PREMIUM (bawaan dari KK21, sekarang TOKO THOHIR PREMIUM) -->
+    <div class="card">
+        <div style="text-align: center; margin-bottom: 0.8rem;">
+            <span style="background: #1e1e1e; padding: 0.2rem 1.2rem; border-radius: 30px;">✨ THOHIR PREMIUM ✨</span>
+            <h2 style="margin: 0.5rem 0;">PREMIUM • TERBUKTI</h2>
+        </div>
+        <h3>💬 Apa Kata Pelanggan?</h3>
+        <p style="margin-bottom: 1rem;">Ribuan pelanggan puas dengan layanan TOKO THOHIR PREMIUM</p>
+
+        <div class="testimonial-grid">
+            <div class="testi-card">
+                <div class="stars">★★★★★</div>
+                <div class="testi-text">"Borongan recommended, Netflix lancar, respon owner cepat & solutif 😍"</div>
+                <div style="font-size: 0.8rem;">— Pelanggan Setia</div>
+            </div>
+            <div class="testi-card">
+                <div class="stars">★★★★★</div>
+                <div class="testi-text">"Spotify unlock 4 device, gak ribet. Langsung dapat akun premium. mantap!!"</div>
+                <div style="font-size: 0.8rem;">— User Aktif</div>
+            </div>
+            <div class="testi-card">
+                <div class="stars">★★★★★</div>
+                <div class="testi-text">"Owner ramah, fast respon, bisa reseller juga. Harga bersahabat. Juara 🌟"</div>
+                <div style="font-size: 0.8rem;">— Reseller Top</div>
+            </div>
+        </div>
+        <div style="text-align: center;">
+            <a href="#" style="color: #cccccc; text-decoration: underline;">📢 Lihat testimoni lengkap di Discord & Telegram →</a>
+        </div>
+    </div>
+
+    <!-- CARD 4 : JOIN RESELLER + HARGA SPESIAL -->
+    <div class="card">
+        <div class="reseller-section">
+            <h2 style="font-size: 2rem;">🌟 Join Reseller Thohir Premium</h2>
+            <p style="margin-bottom: 1rem;">Daftar reseller & dapat akses ke semua produk dengan harga spesial. Jual sendiri, untung tanpa batas!</p>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+                <div class="badge">📦 SEMUA PRODUK</div>
+                <div class="badge">💰 HARGA RESELLER</div>
+                <div class="badge">🤝 24/7 SUPPORT</div>
+            </div>
+            <div class="price-badge">
+                Mulai Rp 60.000
+            </div>
+            <p>Pendaftaran reseller eksklusif • keuntungan besar</p>
+            <div class="btn-group">
+                <a href="https://wa.me/6285936682759?text=Halo%20Toko%20Thohir%20Premium%2C%20saya%20mau%20daftar%20reseller" target="_blank" class="btn btn-primary">📝 Daftar via WhatsApp</a>
+                <a href="#" class="btn btn-outline">💬 Tanya Reseller</a>
+            </div>
+            <hr>
+            <h3 style="margin-top: 0.5rem;">📞 Mau Order? Let's Go!</h3>
+            <p>Hubungi kami sekarang – respon cepat & proses mudah langsung jadi.</p>
+            <div class="btn-group">
+                <a href="https://wa.me/6285936682759" target="_blank" class="btn-outline btn">📱 Chat WhatsApp Owner</a>
+                <a href="#" class="btn-outline btn">🕒 Live Chat 24/7</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD INFORMASI TAMBAHAN (dari gambar kedua yang gagal fetch, tetap tampilkan info) -->
+    <div class="card">
+        <div style="text-align: center;">
+            <span style="background: #1f1f1f; padding: 0.3rem 1rem; border-radius: 30px;">🔄 Layanan Lengkap</span>
+            <p style="margin: 1rem 0;">Semua akun premium, streaming, AI tools, dan kebutuhan digital ada di TOKO THOHIR PREMIUM. Jika ada kendala gambar, hubungi CS kami.</p>
+            <div class="btn-group">
+                <a href="https://wa.me/6285936682759" target="_blank" class="btn btn-primary">🎯 Bantuan Admin</a>
+                <a href="#" class="btn-outline btn">📖 Katalog</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 TOKO THOHIR PREMIUM • Akses Resmi • Harga Terjangkau • Support 24 Jam</p>
+        <p>Konfirmasi pembayaran: 085936682759 (Owner) • QRIS DANA tersedia</p>
+    </footer>
+</div>
+</body>
+</html>
